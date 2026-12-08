@@ -1,4 +1,4 @@
-# CanaryVault — Active Cyber Deception & Honeytoken Deployment Toolkit
+# CanaryVault - Active Cyber Deception & Honeytoken Deployment Toolkit
 
 [![Deception: Honeytoken](https://img.shields.io/badge/Security-Cyber%20Deception-purple.svg)](#)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](#)

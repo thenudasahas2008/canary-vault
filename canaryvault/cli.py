@@ -7,7 +7,7 @@ from canaryvault.generators.document_watermark import DocumentWatermarker
 
 def main():
     parser = argparse.ArgumentParser(
-        description="CanaryVault — Active Cyber Deception & Honeytoken Generation Engine"
+        description="CanaryVault - Active Cyber Deception & Honeytoken Generation Engine"
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
